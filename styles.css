@@ -1,6 +1,7 @@
-/* Estilos del panel de YoLo.
-   Este archivo está casi vacío a propósito: el diseño lo hacés vos. */
-
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Consolas", "Courier New", monospace;
+  background-color: #e7eeff;
+  color: #000000;
+  margin: 0;
+  padding: 24px;
 }
