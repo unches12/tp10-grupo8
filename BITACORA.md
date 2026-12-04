@@ -30,8 +30,14 @@ BITACORA.md
 
 ## 4/12
 
-- **Qué hicimos:** Continué personalizando el CSS y trabajando sobre el diseño de la página.
+- **Qué hicimos:** Continué personalizando el CSS y trabajando sobre el diseño de la página. También realicé el informe breve, actualicé el tablero de Trello y revisé los últimos detalles del proyecto.
+
+  Mi compañero continuó trabajando en el diseño de la página, realizando cambios en `styles.css` para mejorar su adaptación a distintos tamaños de pantalla sin modificar el estilo original. Luego guardó y subió los cambios a GitHub.
+
+  También practicó la configuración del router en el simulador, incluyendo la reserva de una dirección IP y su comprobación mediante comandos. Además, revisó la lámina 38 y realizó un esquema de red para comprender cómo se comunican los componentes del proyecto.
+
+  Por último, actualizó el README del repositorio con información sobre YoLo y pudo subir los cambios correctamente. Durante las actividades utilizó ChatGPT como ayuda para comprender algunos conceptos y resolver dudas.
 
 - **Problemas:** Cuando intenté subir mis cambios, se generó un conflicto porque no tenía guardadas las actualizaciones que mi compañero había realizado para adaptar la interfaz a los celulares. Al principio no sabía cómo resolverlo, así que borré el contenido que aparecía y escribí una parte de mi código, pero tampoco pude subirlo.
 
-- **Qué decidimos:** Con ayuda de Gemini, seguí algunos pasos para intentar solucionar el conflicto y luego realicé un commit indicando que lo había resuelto. Sin embargo, el conflicto volvió a aparecer cuando continué trabajando. Finalmente, encontré una opción para resolverlo desde VS Code, donde pude elegir qué cambios quería conservar y cuáles descartar. Después de seleccionar las partes correspondientes y guardar los cambios, pude continuar trabajando sin que volvieran a aparecer conflictos.
+- **Qué decidimos:** Con ayuda de Gemini, seguí algunos pasos para intentar solucionar el conflicto y luego realicé un commit indicando que lo había resuelto. Sin embargo, el conflicto volvió a aparecer cuando continué trabajando. Finalmente, encontré la opción de resolverlo desde el editor de combinación de VS Code, donde pude elegir qué cambios quería conservar y cuáles descartar. Después de seleccionar las partes correspondientes y guardar los cambios, pude continuar trabajando sin que volvieran a aparecer conflictos.
