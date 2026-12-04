@@ -61,7 +61,7 @@ El sistema está formado por cuatro componentes principales:
 
 ## 5. Captura de la aplicación funcionando
 
-**Pendiente:** agregar una captura de pantalla de la aplicación web funcionando.
+![Aplicación YoLo funcionando](captura-yolo.png)
 
 ## Archivos del proyecto
 
