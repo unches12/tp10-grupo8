@@ -1,19 +1,34 @@
-# YoLo · Panel de control (plantilla)
+# YoLo – Panel de control del robot
 
-Plantilla del TP8 de Software II: una app web súper básica para controlar el robot YoLo. Por ahora el robot está simulado: cada botón muestra el comando en la página y lo suma a la lista de últimos comandos.
+## Descripción
+YoLo es un proyecto escolar que consiste en desarrollar un panel web para controlar un robot mediante una conexión Wi-Fi.
 
-## Archivos
+Desde la página web se podrán enviar comandos para controlar sus movimientos y visualizar la cámara del robot.
 
-- `index.html`: la estructura de la página.
-- `styles.css`: los estilos. Está casi vacío: el diseño lo hacés vos.
-- `app.js`: el comportamiento de los botones.
+## Componentes del proyecto
+- **App web:** desarrollada con HTML, CSS y JavaScript.
+- **Servidor:** utiliza Node.js y Express para recibir los comandos.
+- **Broker MQTT:** utiliza Mosquitto para transmitir los comandos al robot.
+- **Robot YoLo:** utiliza una placa ESP32-CAM, motores y cámara.
 
-## Cómo verla
+## Comunicación
+El sistema utiliza:
+- HTTP para comunicar la aplicación web con el servidor.
+- MQTT para enviar los comandos desde el servidor hasta el robot.
+- HTTP (MJPEG) para transmitir el video directamente desde el robot hasta la aplicación web.
 
-Abrí la carpeta en VS Code, clic derecho sobre `index.html` → **Open with Live Server**.
+## Archivos del proyecto
+- `index.html`: estructura de la página web.
+- `styles.css`: diseño y estilos.
+- `app.js`: funciones y controles de la aplicación.
+- `README.md`: información general del proyecto.
 
-## Qué podés cambiar y qué no
+## Cómo abrir la aplicación
+1. Descargar o clonar el repositorio.
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Abrir `index.html` con Live Server.
 
-- **Sí:** todo el HTML (textos, etiquetas, orden, imágenes, enlaces) y todo el CSS. El recuadro `camara` es el lugar del video del robot en el TP final: podés moverlo y darle estilo.
-- **No:** los `id` (`estado`, `historial`, `controles`), los atributos `data-comando` de los botones ni la línea `<script src="app.js">`. El JavaScript los usa: si los borrás o los cambiás, los botones dejan de funcionar.
-- `app.js` no se modifica en este TP.
+**Nota:** la versión inicial de la aplicación permite probar los controles mediante una simulación. La comunicación real con el robot se incorporará durante el desarrollo del proyecto.
+
+## Objetivo
+Desarrollar un sistema que permita controlar el robot YoLo desde una aplicación web y comprobar la comunicación entre sus diferentes componentes.
