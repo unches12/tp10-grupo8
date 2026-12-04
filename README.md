@@ -17,6 +17,8 @@ El sistema está formado por cuatro componentes principales:
 - **Broker MQTT:** utiliza Mosquitto, en el puerto 1883.
 - **Robot YoLo:** utiliza una placa ESP32-CAM, motores y cámara.
 
+![Esquema de red del proyecto YoLo](esquema-red-yolo.png)
+
 ### Comunicación entre componentes
 
 - La aplicación web se comunica con el servidor mediante HTTP.
