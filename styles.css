@@ -10,3 +10,16 @@ body {
 h1, h2 {
   color: #002636;
 }
+button {
+  background-color: #657494;
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #86a9f3;
+}
