@@ -13,6 +13,19 @@ body {
 h1, h2 {
   color: #002636;
 }
+
+h1 {
+  font-size: clamp(26px, 5vw, 36px);
+}
+
+h2 {
+  font-size: clamp(20px, 4vw, 26px);
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
 button {
   background-color: #657494;
   color: #000000;
